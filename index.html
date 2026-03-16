@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estadísticas del Salón</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <script type="module">
+    import Cl_cSalon from "./dist/controllers/Cl_cSalon.js";
+    new Cl_cSalon();
+  </script>
+
+  <div class="container mt-5">
+
+    <section id="vSalon" class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="card-title text-primary mb-4">Salon de Clases</h2>
+        
+        <button id="vSalon_btAceptar" class="btn btn-primary mb-4">
+          + Procesar Nuevo Estudiante
+        </button>
+        
+        <div class="alert alert-info">
+          <strong>Edad promedio de los estudiantes:</strong> <span id="vSalon_lblEdadPromedio">0</span>
+        </div>
+
+        <div class="alert alert-warning">
+          <strong>Estudiante con mayor edad:</strong> <span id="vSalon_lblNombreMayor">---</span>
+        </div>
+
+        <div class="alert alert-success mb-0">
+          <strong>Porcentaje de chicas mayores de edad:</strong> <span id="vSalon_lblPorcenChicaMayor">0</span>%
+        </div>
+      </div>
+    </section>
+
+    <section id="vEstudiante" class="card shadow" hidden>
+      <div class="card-body">
+        <h3 class="card-title mb-4">Datos del Estudiante</h3>
+        
+        <div class="mb-3">
+          <label class="form-label fw-bold">Nombre:</label>
+          <input type="text" id="vEstudiante_inNombre" class="form-control" placeholder="Ej: Pedro">
+        </div>
+        
+        <div class="mb-3">
+          <label class="form-label fw-bold">Sexo (M/F):</label>
+          <input type="text" id="vEstudiante_inSexo" class="form-control" placeholder="Ej: M">
+        </div>
+
+        <div class="mb-4">
+          <label class="form-label fw-bold">Edad:</label>
+          <input type="number" id="vEstudiante_inEdad" class="form-control" placeholder="Ej: 18">
+        </div>
+        
+        <div class="d-flex gap-2">
+          <button id="vEstudiante_btCancelar" class="btn btn-secondary">Cancelar</button>
+          <button id="vEstudiante_btAceptar" class="btn btn-success">Aceptar</button> 
+        </div>
+      </div>
+    </section>
+
+  </div> 
+</body>
+</html>
